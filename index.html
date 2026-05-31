@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>For end..</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-ambient">
+    <div class="glow g1"></div>
+    <div class="glow g2"></div>
+    <div class="glow g3"></div>
+    <div class="glow g4"></div>
+    <div class="glow g5"></div>
+  </div>
+
+  <audio id="audio-intro" loop>
+    <source src="music_1.mp3" type="audio/mpeg">
+  </audio>
+  
+  <audio id="audio-body" loop>
+    <source src="music_2.mp3" type="audio/mpeg">
+  </audio>
+
+  <audio id="audio-final" loop>
+    <source src="music_3.mp3" type="audio/mpeg">
+  </audio>
+
+  <audio id="audio-music4" loop>
+    <source src="music_4.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="cinematic-seq" id="cinematic-seq">
+    <h2 class="cine-text" id="cine-text"></h2>
+  </div>
+
+  <section id="screen1" class="screen active">
+    <div class="intro-card">
+      <div class="badge"><span class="dot"></span>For my...</div>
+      <h1 class="intro-title">Welcome...</h1>
+      <p class="intro-text">
+        espero te encuentres bien… ponte unos audífonos y disfrútalo :)
+      </p>
+
+      <div class="start-row">
+        <button id="btn-start" class="btn">Empezar...</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="screen2" class="screen">
+    <div class="shell">
+      <div class="main-wrap">
+        
+        <div class="panel left-panel">
+          <div class="hero">
+            <div class="kicker">Al transcurso del tiempo...</div>
+            <h2>Comprendí que las personas cambian y que eso también forma parte de crecer</h2>
+            
+            <p>
+              Con el pasar de los años, empecé a notar cómo los caminos que alguna vez parecían ir en la misma dirección terminaban tomando rumbos distintos. Poco a poco, las conversaciones se hicieron menos frecuentes, las costumbres cambiaron y los días comenzaron a transcurrir de manera diferente para cada uno.
+            </p>
+
+            <p>
+              Mientras tanto, la vida seguía avanzando. Llegaron nuevas experiencias, nuevos desafíos y nuevas responsabilidades. Hubo momentos de alegría, otros de incertidumbre, y muchos en los que simplemente aprendí a continuar. A veces miraba atrás y recordaba aquellas etapas que parecían tan cercanas, aunque el tiempo ya las hubiera convertido en recuerdos lejanos.
+            </p>
+            
+            <p>
+              No todo resultó como alguna vez imaginé, pero cada etapa dejó algo valioso. Algunas personas permanecieron, otras se quedaron únicamente en la memoria, y unas cuantas pasaron a formar parte de las historias que uno cuenta cuando piensa en todo lo que ha vivido. Al final, entendí que crecer también significa aceptar que la vida de cada persona sigue su propio curso, incluso cuando en algún momento compartieron el mismo camino.
+            </p>
+
+            <p>
+               Y aunque muchas cosas cambiaron, todavía hay recuerdos que conservan su lugar, no porque pertenezcan al presente, sino porque formaron parte de una etapa que ayudó a construir quién soy yo hoy en día.
+            </p>
+          </div>
+
+          <div class="message-grid">
+            <article class="msg-card">
+              <span class="tag">Tiempo</span>
+              <p>
+                Algunas personas se marcharon de nuestras vidas, pero dejaron lecciones y sentimientos que permanecen mucho después de su partida.
+              </p>
+            </article>
+
+            <article class="msg-card">
+              <span class="tag">Recuerdos</span>
+              <p>
+               Hay momentos contigo que quedaron tan bien guardados en mi memoria, que aún hoy regresan con la misma calidez de entonces.
+              </p>
+            </article>
+
+            <article class="msg-card">
+              <span class="tag">Distancia</span>
+              <p>
+               Aunque la distancia cambie muchas cosas, el aprecio que guardo por ti sigue encontrando un lugar en mi ser.
+              </p>
+            </article>
+
+            <article class="msg-card">
+              <span class="tag">Vivido</span>
+              <p>
+                Quizás el tiempo pasó, pero sigo agradeciendo cada instante que tuve la suerte de compartir contigo.
+              </p>
+            </article>
+          </div>
+
+          <div class="notes">
+            <div class="note">
+              <strong>I.</strong> Aunque ambos hemos permanecido en lugares incorrectos, al menos... nos encontramos el uno al otro cuando más lo necesitábamos.
+            </div>
+            <div class="note">
+              <strong>II.</strong> A veces las personas no llegan para quedarse, sino para dejar una huella tan profunda que el tiempo nunca consigue borrarla.
+            </div>
+            <div class="note">
+              <strong>III.</strong> Algunas de las historias terminan, pero el cariño que dejaron encuentran la forma de quedarse.
+            </div>
+          </div>
+
+          <div class="controls">
+            <button id="btn-next" class="btn alt">Ir al final...</button>
+          </div>
+        </div>
+
+        <div class="panel right-panel">
+          <div class="image-stack">
+            
+            <div class="photo-container">
+              <div class="photo">
+                <img src="Image_1.jpeg" alt="Imagen 1">
+              </div>
+            </div>
+
+            <div class="photo-container">
+              <div class="photo">
+                <img src="Image_2.jpeg" alt="Imagen 2">
+              </div>
+            </div>
+
+            <div class="sidebar-box">
+              <p>
+                Me agrada ver tus fotos y notar el gran cambio que lograste tener con el transcurso del tiempo, ver que ya no eres la misma persona y que debía acoplarme a tu nueva personalidad… pero supongo que también era parte de crecer, de entender que las personas cambian, maduran y empiezan a ver la vida de otra manera. Aun así, hay algo bonito en recordar cómo eras antes y comparar en lo que te has convertido ahora.
+              </p>
+            </div>
+            
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <section id="screen3" class="screen final-screen">
+    <div class="final-card" id="final-card-element">
+      <div class="depth-field"></div>
+      
+      <div class="final-inner">
+        <h2 class="final-title">En fin, me alegro de que la vida nos haya dado la oportunidad de conocernos y compartir algunos buenos recuerdos</h2>
+        <p class="final-lead">
+          Si algún día tienes uno de esos días en los que nada parece salir bien, no dudes en buscarme. Quizás no pueda cambiar lo que esté ocurriendo, pero al menos puedo escucharte, como en aquellos momentos en los que una simple conversación lograba hacer el día un poco más llevadero.
+        </p>
+
+        <div class="loop-zone">
+          <p class="final-line">
+            No vale la pena cargar en silencio con todo aquello que termina pesando más de la cuenta, porque tarde o temprano te consumirá de una manera inigualable...
+          </p>
+        </div>
+
+        <button id="btn-loop" class="btn infinite-button">
+          Final...
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <canvas id="lienzoFuegos" style="position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 5; display: none;"></canvas>
+  
+  <div class="neon-scene" id="neon-scene"></div>
+  
+  <h2 class="final-whisper" id="mensaje-ximena">
+      Puede que las cosas no siempre salgan como esperas, pero eso no cambia todo lo que has sido capaz de superar hasta ahora. Sigue avanzando a tu ritmo; cada pequeño paso también cuenta.
+  </h2>
+  
+  <button id="btn-ultimo-mensaje" class="hidden">Hay algo más...</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
